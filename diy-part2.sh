@@ -8,8 +8,7 @@
 # Blog: https://p3terx.com
 #============================================================
 
-# Modify default IP
-sed -i 's/192.168.6.1/192.168.233.1/g' package/base-files/files/bin/config_generate
+# Default IP: keep upstream 192.168.6.1 (matches current LAN, no sed needed)
 
 # 已移除 OpenClash（改用 PassWall2），以下 OpenClash 备份优化脚本已注释。
 # 若以后重新启用 OpenClash，取消下面整段注释即可。
